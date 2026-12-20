@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <title>Lydplan · Sonos</title>
+    <link rel="stylesheet" href="static/style.css" />
+    <link rel="icon" href="static/mark.svg" type="image/svg+xml" />
+    <script defer src="static/wave.js"></script>
+    <script defer src="static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#ukeplan"
+          ><img src="static/mark.svg" width="36" height="36" alt="" />Lydplan</a
+        >
+        <nav aria-label="Hovedmeny"></nav>
+        <button type="button" id="room" class="outline room" data-action="room"></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div role="alert" id="network" hidden></div>
+      <section id="hero" aria-label="Avspilling">
+        <canvas id="wave" aria-hidden="true"></canvas>
+        <div id="now"></div>
+      </section>
+      <div role="status" id="warning" hidden></div>
+      <div id="content"><p>Henter ukeplan …</p></div>
+      <footer></footer>
+    </main>
+    <dialog id="dialog" aria-labelledby="dialog-title"><form id="editor"></form></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
